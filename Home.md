@@ -1,0 +1,25 @@
+# Welcome to the piloopdrumbox wiki!
+
+## 13 December 2019
+As of now, I plan to combine Python with PureData (as the guy from the video shared all of his code, I think that would be a good start). PureData is a visual code language which is often used for building musical instruments/pedals/effects/etc, so that seems appropriate. 
+
+Together with Peter (luckily with a lot more technical knowledge than I have), we made a list of items we would definitely need:
+1. [Buttons](https://www.sparkfun.com/products/7835) and a [PCB](https://www.sparkfun.com/products/8033) to wire up the buttons. As the Pi has a limited amount of GPIO pins, it is not very efficient to wire up 16 different buttons. Luckily this PCB has a matrix schema for the buttons, such that only 8 pins can be used (4 rows, 4 columns). 
+2. A [soundcard]("https://www.thomann.de/nl/behringer_ucontrol_uca_222.htm"), which works well with the Pi and PureData (according to their website at least). 
+3. LED's, RGB for some whiny colors on the buttons. These can be wired up using the same PCB as the buttons. 
+4. An LCD, mainly to visualize the beat/tempo of the loop, and for settings
+5. Jumper cables, to wire up the PCB to the Pi
+6. Diodes, for the buttons
+I got the technical stuff for 3,4,5 and 6 from [opencircuit](https://opencircuit.nl/), which were super fast in delivering the first parts. Now we wait for the soundcard and the buttons to arrive and we can start to wire it all up. Finally, I would like to share the initial render for the box, also made by Peter (friends TU Delft ftw)! 
+![First delivery](https://github.com/roberthofman/piloopdrumbox/blob/main/images/first_delivery.jpeg)
+![First render](https://github.com/roberthofman/piloopdrumbox/blob/main/images/init_render.jpg)
+
+## 1 January 2020
+I spend some time during the Christmas break on the code. I did stick to PureData, which turns out to be very effective for timing/recording/looping etc. I plan to cover the code in a short video in the coming weeks. In order to work with the GPIO buttons, I will need to use Python. So to communicate between Python and PD, I use a socket (TCP) connection. 
+
+
+# Usefull sources for reference
+* puredata: https://puredata.info/docs/raspberry-pi/
+* Linux audio/rpi: https://wiki.linuxaudio.org/wiki/raspberrypi
+  * e.g.: The RPi has a USB2.0 controller that apparently can cause issues with USB1.1 audio interfaces. The solution is to force the controller to use USB1.1 mode. You can do this by adding the following kernel parameter to your /boot/cmdline.txt file on your RPi: 
+`dwc_otg.speed=1`
