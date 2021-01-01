@@ -1,5 +1,15 @@
 # Welcome to the piloopdrumbox wiki!
 
+## 1 January 2020
+I spend some time during the Christmas break on the code. I did stick to PureData, which turns out to be very effective for timing/recording/looping etc. I plan to cover the code in a short video in the coming weeks. In order to work with the GPIO buttons, I will need to use Python. So to communicate between Python and PD, I use a socket (TCP) connection. 
+
+Sending data to PD turns out to be very easy. An echo command with 'pdsend' will do the trick:
+`os.system("echo '" + CHANNEL + " " + MESSAGE + ";' | "pdsend " + PORT)`
+Within PD I route the messages using the channel number to the appropriate variables. 
+Receiving data from PD is a bit more complicated, as you need to set up a socket connection. I will cover this in the video. 
+
+The buttons will probably be delivered next week, so then the soldering starts. Very curious how it will end up!
+
 ## 13 December 2019
 As of now, I plan to combine Python with PureData (as the guy from the video shared all of his code, I think that would be a good start). PureData is a visual code language which is often used for building musical instruments/pedals/effects/etc, so that seems appropriate. 
 
@@ -14,8 +24,6 @@ I got the technical stuff for 3,4,5 and 6 from [opencircuit](https://opencircuit
 ![First delivery](https://github.com/roberthofman/piloopdrumbox/blob/main/images/first_delivery.jpeg)
 ![First render](https://github.com/roberthofman/piloopdrumbox/blob/main/images/init_render.jpg)
 
-## 1 January 2020
-I spend some time during the Christmas break on the code. I did stick to PureData, which turns out to be very effective for timing/recording/looping etc. I plan to cover the code in a short video in the coming weeks. In order to work with the GPIO buttons, I will need to use Python. So to communicate between Python and PD, I use a socket (TCP) connection. 
 
 
 # Usefull sources for reference
