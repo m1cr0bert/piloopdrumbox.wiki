@@ -1,7 +1,9 @@
 # Welcome to the piloopdrumbox wiki!
 
 ## 16 January 2020
-The coding part is pretty much done!
+The coding part is pretty much done! Will be covered in a video soon :)
+We fixed the wiring up of the buttons and the LCD, and Peter made a new render of the final components:
+![render](https://github.com/roberthofman/piloopdrumbox/blob/main/images/render.jpeg)
 
 ## 1 January 2020
 I spend some time during the Christmas break on the code. I did stick to PureData, which turns out to be very effective for timing/recording/looping etc. I plan to cover the code in a short video in the coming weeks. In order to work with the GPIO buttons, I will need to use Python. So to communicate between Python and PD, I use a socket (TCP) connection. 
