@@ -1,17 +1,19 @@
 # Welcome to the piloopdrumbox wiki!
 
+## 16 January 2020
+The coding part is pretty much done!
+
 ## 1 January 2020
 I spend some time during the Christmas break on the code. I did stick to PureData, which turns out to be very effective for timing/recording/looping etc. I plan to cover the code in a short video in the coming weeks. In order to work with the GPIO buttons, I will need to use Python. So to communicate between Python and PD, I use a socket (TCP) connection. 
 
 Sending data to PD turns out to be very easy. An echo command with 'pdsend' will do the trick:
 `os.system("echo '" + CHANNEL + " " + MESSAGE + ";' | "pdsend " + PORT)`
 Within PD I route the messages using the channel number to the appropriate variables. 
-Receiving data from PD is a bit more complicated, as you need to set up a socket connection. I will cover this in the video. 
 
 The buttons will probably be delivered next week, so then the soldering starts. Very curious how it will end up!
 
 ## 13 December 2019
-As of now, I plan to combine Python with PureData (as the guy from the video shared all of his code, I think that would be a good start). PureData is a visual code language which is often used for building musical instruments/pedals/effects/etc, so that seems appropriate. 
+As of now, I plan to combine Python with PureData (as the guy from this [video](https://www.youtube.com/watch?v=_nBK8sAl9nw&t=854s) shared all of his code, I think that would be a good start). PureData is a visual code language which is often used for building musical instruments/pedals/effects/etc, so that seems appropriate. 
 
 Together with Peter (luckily with a lot more technical knowledge than I have), we made a list of items we would definitely need:
 1. [Buttons](https://www.sparkfun.com/products/7835) and a [PCB](https://www.sparkfun.com/products/8033) to wire up the buttons. As the Pi has a limited amount of GPIO pins, it is not very efficient to wire up 16 different buttons. Luckily this PCB has a matrix schema for the buttons, such that only 8 pins can be used (4 rows, 4 columns). 
