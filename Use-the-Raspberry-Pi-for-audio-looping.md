@@ -23,7 +23,7 @@ Together with Peter (luckily with a lot more technical knowledge than I have), w
 1. [Buttons](https://www.sparkfun.com/products/7835) and a [PCB](https://www.sparkfun.com/products/8033) to wire up the buttons. As the Pi has a limited amount of GPIO pins, it is not very efficient to wire up 16 different buttons. Luckily this PCB has a matrix schema for the buttons, such that only 8 pins can be used (4 rows, 4 columns). 
 2. A [soundcard](https://www.thomann.de/nl/behringer_ucontrol_uca_222.htm), which works well with the Pi and PureData (according to their website at least). 
 3. LED's, RGB for some whiny colors on the buttons. These can be wired up using the same PCB as the buttons. 
-4. An LCD, mainly to visualize the beat/tempo of the loop, and for settings
+4. An [LCD](https://opencircuit.nl/Product/16x2-Karakters-lcd-module-blauw-5V), mainly to visualize the beat/tempo of the loop, and for settings. To reduce the number of pins, and for an easy connection with the Pi, I also used an [I2C interface](https://opencircuit.nl/Product/I2C-LCD-interface-module). 
 5. Jumper cables, to wire up the PCB to the Pi
 6. Diodes, for the buttons
 I got the technical stuff for 3,4,5 and 6 from [opencircuit](https://opencircuit.nl/), which were super fast in delivering the first parts. Now we wait for the soundcard and the buttons to arrive and we can start to wire it all up. Finally, I would like to share the initial render for the box, also made by Peter (friends TU Delft ftw)! 
