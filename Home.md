@@ -1,5 +1,3 @@
-# Welcome to the piloopdrumbox wiki!
-
 ## 24 January 2020
 Here we go, printing has started!  
 ![print](https://github.com/roberthofman/piloopdrumbox/blob/main/images/3d_print.gif)
