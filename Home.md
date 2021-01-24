@@ -1,12 +1,12 @@
 # Welcome to the piloopdrumbox wiki!
 
 ## 24 January 2020
-Here we go, printing has started! 
+Here we go, printing has started!  
 ![print](https://github.com/roberthofman/piloopdrumbox/blob/main/images/3d_print.gif)
 
 ## 16 January 2020
 The coding part is pretty much done! Will be covered in a video soon :)
-We fixed the wiring up of the buttons and the LCD, and Peter made a new render of the final components:
+We fixed the wiring up of the buttons and the LCD, and Peter made a new render of the final components:  
 ![render](https://github.com/roberthofman/piloopdrumbox/blob/main/images/render.jpeg)
 
 ## 1 January 2020
