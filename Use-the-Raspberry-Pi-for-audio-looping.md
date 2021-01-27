@@ -1,3 +1,7 @@
+## 27 January 2020
+Here is the final render of the box:  
+![render3](https://github.com/roberthofman/piloopdrumbox/blob/main/images/render3.jpeg)
+
 ## 24 January 2020
 Here we go, printing has started!  
 ![print](https://github.com/roberthofman/piloopdrumbox/blob/main/images/3d_print.gif)
